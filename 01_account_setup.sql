@@ -47,3 +47,14 @@ use role accountadmin;
 grant execute task on account to role sysadmin;
 grant usage on warehouse flowbridge_pipeline_wh to role sysadmin;
 grant usage on warehouse flowbridge_analytics_wh to role sysadmin;
+
+grant all privileges on database flowbridge_dev_db to role sysadmin;
+grant all privileges on database flowbridge_prod_db to role sysadmin;
+
+grant all privileges on all schemas
+ in database flowbridge_dev_db to role sysadmin;
+
+grant all privileges on all schemas
+ in database flowbridge_prod_db to role sysadmin;
+show databases like 'flow%';
+show resource monitors;
